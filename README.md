@@ -1,7 +1,13 @@
 
 # AI Training Week 1
 
-This repository contains Git and data science projects.
+<<<<<<< HEAD
+
+This repository contains Python, AI, Git and data science projects.
+
+=======
+
+>>>>>>> conflict-one
 
 ## Topics
 - Git and GitHub
